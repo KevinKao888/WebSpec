@@ -77,7 +77,7 @@ git clone [貼上WebPage網址]
 
 ### 四、參考答案生成
 1. 開啟 Gemini：[連結](https://gemini.google.com/)
-2. 聊天貼上以下內容
+2. 聊天貼上以下提示詞
 
 ```markdown
 請幫我修改以下 Markdown 內容，在內容中回答其中12題問題，每1題的答案直接置於每1題的問題下方。
