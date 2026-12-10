@@ -53,7 +53,7 @@ git clone [貼上WebPage網址]
 ```
 
 ### 四、簡報連結生成
-1. 開啟 Gemini Notebook 平台：[連結](https://notebook.google.com){:target="_blank"}
+1. 開啟 Gemini Notebook 平台：[連結](https://notebook.google.com)
 2. 新增筆記本
 3. 新增來源
    1. 上傳檔案
