@@ -78,6 +78,7 @@ git clone [貼上WebPage網址]
 ### 四、參考答案生成
 1. 開啟 Gemini：[連結](https://gemini.google.com/)
 2. 聊天貼上以下內容
+
 ```markdown
 請幫我修改以下 Markdown 內容，在內容中回答其中12題問題，每1題的答案直接置於每1題的問題下方。
 # 書面報告(20%)
@@ -116,7 +117,8 @@ git clone [貼上WebPage網址]
 ### 五、參考資料(不計分)
 1. 請列舉資料來源，如網址、AI工具等
 ```
-
+3. 下載回答的 Markdown 內容
+4. 取代以下檔案：D:\Web\WebSpec_學號\reports\report1.md
 
 ## 評分標準
 1. 評分項目及配分
